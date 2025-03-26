@@ -9,6 +9,15 @@ See also:
 
 ## [v1.3] - tbc
 
+### Removed
+
+- Changelog moved to wiki
+
+### Changed
+
+- Readme now redirects to wiki
+- Version variables moved from config to environment variables
+
 ## [v1.2] - 2025-03-11 16:15
 
 ### Changed
