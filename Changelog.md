@@ -1,11 +1,9 @@
-# Changelog
-
 All notable changes to the BSPED Paediatric DKA Calculator API codebase will be documented in this file.
 
 See also:
 
-- [Client changelog](https://github.com/dan-leach/dka-calculator/blob/main/changelog.md)
-- [Contributors](https://github.com/dan-leach/dka-calculator/blob/main/contributors.md) to the project.
+- [Client changelog](https://github.com/dan-leach/dka-calculator/wiki/Changelog)
+- [Contributors](https://github.com/dan-leach/dka-calculator/wiki/Contributors) to the project.
 
 ## [v1.3] - tbc
 
