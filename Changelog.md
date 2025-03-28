@@ -5,7 +5,7 @@ See also:
 - [Client changelog](https://github.com/dan-leach/dka-calculator/wiki/Changelog)
 - [Contributors](https://github.com/dan-leach/dka-calculator/wiki/Contributors) to the project.
 
-## [v1.3] - tbc
+## [v1.3] - 2025-03-28 00:30
 
 ### Removed
 
