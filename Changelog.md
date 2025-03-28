@@ -14,7 +14,7 @@ See also:
 ### Changed
 
 - Readme now redirects to wiki
-- Version variables moved from config to environment variables
+- Version variables and last updated date moved from config to environment variables
 
 ## [v1.2] - 2025-03-11 16:15
 
