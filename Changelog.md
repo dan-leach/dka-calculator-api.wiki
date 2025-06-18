@@ -3,6 +3,7 @@ All notable changes to the BSPED Paediatric DKA Calculator API codebase will be 
 See also:
 
 - [Client changelog](https://github.com/dan-leach/dka-calculator/wiki/Changelog)
+- [ICP changelog](https://github.com/dan-leach/dka-calculator/wiki/Integrated-Care-Pathway-(ICP)-Changelog)
 - [Contributors](https://github.com/dan-leach/dka-calculator/wiki/Contributors) to the project.
 
 ## [v1.4] - 2025-04-29 16:02
