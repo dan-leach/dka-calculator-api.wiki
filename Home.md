@@ -1,4 +1,4 @@
-# BSPED DKA Calculator API
+# BSPED Paediatric DKA Calculator API
 
 A Express.js API calculating variables required for individualised versions of the **integrated care pathway for the management of children and young people under the age of 18 years with Diabetic Ketoacidosis** (2021) in line with [BSPED guidance](https://www.bsped.org.uk/clinical-resources/bsped-dka-guidelines/).
 
