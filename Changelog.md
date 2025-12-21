@@ -6,6 +6,11 @@ See also:
 - [ICP changelog](https://github.com/dan-leach/dka-calculator/wiki/Integrated-Care-Pathway-(ICP)-Changelog)
 - [Contributors](https://github.com/dan-leach/dka-calculator/wiki/Contributors) to the project.
 
+## [v1.6] - 2025-12-21 13:30
+
+### Added
+- Routes to enable adding retrospective episodes, adding patient hashes to existing episodes, checking retrospective audit status
+
 ## [v1.5] - 2025-06-19 14:30
 
 ### Added
