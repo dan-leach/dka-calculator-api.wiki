@@ -7,21 +7,25 @@ See also:
 - [Contributors](https://github.com/dan-leach/dka-calculator/wiki/Contributors) to the project.
 
 ## [v1.6] - 2025-12-21 13:30
+https://github.com/dan-leach/dka-calculator-api/pull/6
 
 ### Added
 - Routes to enable adding retrospective episodes, adding patient hashes to existing episodes, checking retrospective audit status
 
 ## [v1.5] - 2025-06-19 14:30
+https://github.com/dan-leach/dka-calculator-api/pull/5
 
 ### Added
 - Config property: URL to new ICP changelog on the wiki
 
 ## [v1.4] - 2025-04-29 16:02
+https://github.com/dan-leach/dka-calculator-api/pull/4
 
 ### Changed
 - Added 'return false' to catch block if audit ID not found on /update route. Avoids unable to set headers after response sent error (server error, had no impact on users).
 
 ## [v1.3] - 2025-03-28 00:30
+https://github.com/dan-leach/dka-calculator-api/pull/3
 
 ### Removed
 
