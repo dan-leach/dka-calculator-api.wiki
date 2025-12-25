@@ -6,6 +6,18 @@ See also:
 - [ICP changelog](https://github.com/dan-leach/dka-calculator/wiki/Integrated-Care-Pathway-(ICP)-Changelog)
 - [Contributors](https://github.com/dan-leach/dka-calculator/wiki/Contributors) to the project.
 
+## [v1.7] - tbc
+https://github.com/dan-leach/dka-calculator-api/pull/7
+
+### Added
+- Enabled auto setting development mode based on environment variables
+- Added centre filter query parameter to decryption request
+- Added imdDecline, ethnicGroup and ethnicSubgroup to retrospective audit dataset
+- Improved decrypt data structure by expanding decrypted object data into columns
+- Improved decrypted export by producing streamlined data export with technical fields removed, test data removed, deduplication completed
+- Added auditRoute field to retrospective audit dataset to allow monitoring of audit workflow use
+- Added retrospectiveAudit field to calculate table to easily identify episodes with completed audit data
+
 ## [v1.6] - 2025-12-21 13:30
 https://github.com/dan-leach/dka-calculator-api/pull/6
 
