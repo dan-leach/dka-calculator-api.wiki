@@ -6,7 +6,7 @@ See also:
 - [ICP changelog](https://github.com/dan-leach/dka-calculator/wiki/Integrated-Care-Pathway-(ICP)-Changelog)
 - [Contributors](https://github.com/dan-leach/dka-calculator/wiki/Contributors) to the project.
 
-## [v1.7] - tbc
+## [v1.7] - 2025-12-26 14:15
 https://github.com/dan-leach/dka-calculator-api/pull/7
 
 ### Added
